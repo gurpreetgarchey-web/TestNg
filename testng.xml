@@ -7,6 +7,8 @@
       <class name="testNGDemo.TestScenario3"/>
       <class name="testNGDemo.TestScenario2"/>
       <class name="testNGDemo.FirstSeleniumScript"/>
+      <class name="testNGDemo.AutomationExercises"/>
+      
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
